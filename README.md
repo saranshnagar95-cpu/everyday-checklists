@@ -1,2 +1,2 @@
-# solar-project-tools
-Open-source templates and tools for solar farm construction projects
+# everyday-checklists
+Free, reusable checklists for everyday tasks like travel, moving house and events
